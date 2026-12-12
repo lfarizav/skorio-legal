@@ -1,23 +1,23 @@
 ---
-title: "Skorio: Termos de uso"
+title: "Skorlearn: Termos de uso"
 permalink: /pt/terms/
 ---
 [English](https://lfarizav.github.io/skorio-legal/terms/) · [Español](https://lfarizav.github.io/skorio-legal/es/terms/)
 
 > Data de vigência: 11 de dezembro de 2026
 
-# Termos de uso do Skorio
+# Termos de uso do Skorlearn
 
-## 1. Quem oferece o Skorio
+## 1. Quem oferece o Skorlearn
 
-O Skorio é oferecido por Luis Felipe Ariza Vesga, pessoa física em Bogotá, Colômbia. Contato: beantagecoffeeroaster@gmail.com.
+O Skorlearn é oferecido por Luis Felipe Ariza Vesga, pessoa física em Bogotá, Colômbia. Contato: beantagecoffeeroaster@gmail.com.
 
-## 2. O que é o Skorio
+## 2. O que é o Skorlearn
 
-O Skorio é um app independente para praticar um exame de proficiência em inglês. Não tem vínculo com a
+O Skorlearn é um app independente para praticar um exame de proficiência em inglês. Não tem vínculo com a
 ETS nem é endossado ou aprovado por ela. TOEFL® é marca registrada da ETS. Os exames de prática são
-originais do Skorio ou criados por você com suas próprias ferramentas de IA. Pontuações e níveis do app
-são auxílios de prática, não resultados oficiais, e o Skorio não promete nenhuma nota em um exame real.
+originais do Skorlearn ou criados por você com suas próprias ferramentas de IA. Pontuações e níveis do app
+são auxílios de prática, não resultados oficiais, e o Skorlearn não promete nenhuma nota em um exame real.
 
 ## 3. Seu uso
 
@@ -28,9 +28,9 @@ direito de usar, como questões reais da ETS.
 ## 4. Seu conteúdo
 
 O que você escreve e grava fica no seu celular. Você é responsável por isso e por fazer cópia se quiser
-guardar. O Skorio não envia nada para lugar nenhum.
+guardar. O Skorlearn não envia nada para lugar nenhum.
 
-Compartilhar uma gravação com um app de IA é uma escolha sua; valem os termos desse app e o Skorio não responde por ele. O retorno de uma IA pode estar errado e não é uma nota oficial.
+Compartilhar uma gravação com um app de IA é uma escolha sua; valem os termos desse app e o Skorlearn não responde por ele. O retorno de uma IA pode estar errado e não é uma nota oficial.
 
 ## 5. Vozes geradas por computador e partes de código aberto
 

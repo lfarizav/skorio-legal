@@ -1,40 +1,40 @@
 ---
-title: "Skorio: Privacy Policy"
+title: "Skorlearn: Privacy Policy"
 permalink: /privacy/
 ---
 [Español](https://lfarizav.github.io/skorio-legal/es/privacy/) · [Português](https://lfarizav.github.io/skorio-legal/pt/privacy/)
 
 > Effective date: December 11, 2026
 
-# Skorio Privacy Policy
+# Skorlearn Privacy Policy
 
 ## Who is responsible
 
-Skorio is published by Luis Felipe Ariza Vesga, an individual (natural person) in Bogotá, Colombia ("I", "the developer"). Contact: beantagecoffeeroaster@gmail.com.
+Skorlearn is published by Luis Felipe Ariza Vesga, an individual (natural person) in Bogotá, Colombia ("I", "the developer"). Contact: beantagecoffeeroaster@gmail.com.
 
 ## Summary
 
-Skorio version 1 works fully offline. It does not ask for internet access and has no user accounts, no ads, no analytics and no purchases. What you do in the app stays on your phone. I do not receive it, see it or share it. Data leaves your phone only when you choose to copy something or to share a recording yourself, as explained below.
+Skorlearn version 1 works fully offline. It does not ask for internet access and has no user accounts, no ads, no analytics and no purchases. What you do in the app stays on your phone. I do not receive it, see it or share it. Data leaves your phone only when you choose to copy something or to share a recording yourself, as explained below.
 
 ## What the app keeps on your phone
 
 - **Exam progress, answers, written texts, results and history** of Reading, Writing, Listening, Speaking and the full exam, in the app's private storage.
 - **Your choices:** the topics you marked as known or new (optional), your theme and language, the exams you imported, whether you saw the first-launch notice, and whether you agreed to share a recording.
-- **Voice recordings** of the microphone check and of your Speaking answers. They are made only while you record, and they are kept in a private folder of the app that Android leaves out of cloud backup and phone-to-phone transfer. Skorio does not analyse them and does not send them anywhere by itself.
+- **Voice recordings** of the microphone check and of your Speaking answers. They are made only while you record, and they are kept in a private folder of the app that Android leaves out of cloud backup and phone-to-phone transfer. Skorlearn does not analyse them and does not send them anywhere by itself.
 - **Microphone permission** is asked only when you use Speaking. You can refuse it and use the other sections.
-- Skorio does not collect your name, email address, location, contacts or device identifiers.
+- Skorlearn does not collect your name, email address, location, contacts or device identifiers.
 
 ## Copying and importing
 
-Some buttons ("Copy for my AI", "Copy prompt") put text on your phone's clipboard: instructions, a prompt, your written answer or the text you typed about what you said, and the names of the topics you marked. Other apps can read the clipboard, so paste it only where you want it to go. When you tap import from the clipboard or from a file, Skorio reads that text or file once to check the exam. It does not send it anywhere.
+Some buttons ("Copy for my AI", "Copy prompt") put text on your phone's clipboard: instructions, a prompt, your written answer or the text you typed about what you said, and the names of the topics you marked. Other apps can read the clipboard, so paste it only where you want it to go. When you tap import from the clipboard or from a file, Skorlearn reads that text or file once to check the exam. It does not send it anywhere.
 
 ## Sharing a recording with an AI app (optional)
 
-Skorio never sends your recordings anywhere on its own. If you tap "Share with my AI", Skorio first asks for your agreement, makes a temporary copy of that one recording in the app's cache, and opens the Android share sheet so that you pick an app. The app you pick receives the file and applies its own terms and privacy policy. Skorio does not control that app and cannot delete the recording from it. Some AI apps may use uploaded audio to train their models or let people review it unless you turn that off in their settings. Your voice is personal data: share only if you are comfortable with that. Skorio deletes the temporary copy later (before the next share, when you reopen the app, or when you delete your data). Feedback from an AI can be generic or wrong, especially its list of mispronounced words, and it is not an official score.
+Skorlearn never sends your recordings anywhere on its own. If you tap "Share with my AI", Skorlearn first asks for your agreement, makes a temporary copy of that one recording in the app's cache, and opens the Android share sheet so that you pick an app. The app you pick receives the file and applies its own terms and privacy policy. Skorlearn does not control that app and cannot delete the recording from it. Some AI apps may use uploaded audio to train their models or let people review it unless you turn that off in their settings. Your voice is personal data: share only if you are comfortable with that. Skorlearn deletes the temporary copy later (before the next share, when you reopen the app, or when you delete your data). Feedback from an AI can be generic or wrong, especially its list of mispronounced words, and it is not an official score.
 
 ## Google Play
 
-You get Skorio from Google Play, which has its own privacy policy and may give me aggregated technical statistics, such as installs, under Google's own terms. Skorio's code sends nothing to me or to anyone.
+You get Skorlearn from Google Play, which has its own privacy policy and may give me aggregated technical statistics, such as installs, under Google's own terms. Skorlearn's code sends nothing to me or to anyone.
 
 ## How to delete your data
 
@@ -55,11 +55,11 @@ Write to beantagecoffeeroaster@gmail.com.
 
 ## Age
 
-Skorio is meant for people aged 16 or over. It is not directed to children. In the EU the GDPR sets the age of digital consent at 16 by default, and a Member State may lower it to no lower than 13.
+Skorlearn is meant for people aged 16 or over. It is not directed to children. In the EU the GDPR sets the age of digital consent at 16 by default, and a Member State may lower it to no lower than 13.
 
 ## Third-party content
 
-The voices in Listening and Speaking are computer generated and credited in the app (Legal screen). Skorio is an independent practice app. TOEFL® is a registered trademark of ETS. This product is not endorsed or approved by ETS.
+The voices in Listening and Speaking are computer generated and credited in the app (Legal screen). Skorlearn is an independent practice app. TOEFL® is a registered trademark of ETS. This product is not endorsed or approved by ETS.
 
 ## Changes
 

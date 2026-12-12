@@ -1,8 +1,8 @@
 ---
-title: Skorio
+title: Skorlearn
 permalink: /
 ---
-# Skorio
+# Skorlearn
 
 Independent English exam practice app. TOEFL® is a registered trademark of ETS. This product is not endorsed or approved by ETS.
 
